@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ansh Sharma | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Ansh Sharma — Full Stack Developer specializing in modern web technologies, cloud infrastructure, and AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <canvas id="loaderCanvas"></canvas>
+    <div class="loader-text">
+      <span class="loader-name">ANSH SHARMA</span>
+      <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
+      <span class="loader-percent" id="loaderPercent">0%</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#stack" class="nav-link" data-section="stack">Stack</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="navMenuBtn" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#stack" class="mobile-link">Stack</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#education" class="mobile-link">Education</a></li>
+      <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">👋 Available for Hire</div>
+      <h1 class="hero-title">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-name" id="heroName">Ansh Sharma</span>
+        <span class="hero-role" id="heroRole"></span>
+      </h1>
+      <p class="hero-desc">
+        I craft immersive digital experiences through code — blending cutting-edge web technologies,
+        cloud infrastructure, and AI to build products that matter.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Work</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="25">0</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label">Certifications</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Years Exp.</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap">
+          <div class="about-avatar-scene" id="aboutAvatarScene"></div>
+          <div class="about-avatar-deco"></div>
+        </div>
+        <div class="about-content">
+          <p class="about-text">
+            I'm a <strong>Full Stack Developer & Cloud Architect</strong> passionate about building scalable, 
+            performant, and beautiful applications. With expertise spanning frontend, backend, and DevOps, 
+            I bridge the gap between design and engineering seamlessly.
+          </p>
+          <p class="about-text">
+            Currently pursuing my <strong>B.Tech in Computer Science</strong>, I continuously push boundaries 
+            by experimenting with generative AI, real-time systems, and 3D web experiences. 
+            When I'm not coding, I contribute to open-source and mentor junior developers.
+          </p>
+          <div class="about-tags">
+            <span class="tag">🚀 Problem Solver</span>
+            <span class="tag">🎨 Design-Minded</span>
+            <span class="tag">☁️ Cloud Native</span>
+            <span class="tag">🤖 AI Enthusiast</span>
+            <span class="tag">📦 Open Source</span>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-lg">Download CV
+            <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section class="section stack" id="stack">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Tech Stack</h2>
+        <p class="section-subtitle">Technologies I work with daily and love</p>
+      </div>
+      <div class="stack-categories">
+
+        <div class="stack-category">
+          <h3 class="stack-cat-title"><span class="stack-icon">⚡</span> Frontend</h3>
+          <div class="stack-cards">
+            <div class="skill-card" data-skill="React" data-level="95">
+              <div class="skill-card-inner">
+                <div class="skill-card-front">
+                  <div class="skill-logo react-logo">⚛️</div>
+                  <span>React</span>
+                </div>
+                <div class="skill-card-back">
+                  <div class="skill-level-ring" data-level="95">
+                    <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 8.17"/></svg>
+                    <span>95%</span>
+                  </div>
+                  <p>Advanced</p>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="Next.js" data-level="90">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">▲</div><span>Next.js</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 16.34"/></svg><span>90%</span></div><p>Expert</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="TypeScript" data-level="88">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo ts-logo">TS</div><span>TypeScript</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 19.61"/></svg><span>88%</span></div><p>Expert</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="Three.js" data-level="80">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">🎲</div><span>Three.js</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 32.68"/></svg><span>80%</span></div><p>Advanced</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-category">
+          <h3 class="stack-cat-title"><span class="stack-icon">🔧</span> Backend</h3>
+          <div class="stack-cards">
+            <div class="skill-card" data-skill="Node.js" data-level="92">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo node-logo">⬡</div><span>Node.js</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 13.07"/></svg><span>92%</span></div><p>Expert</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="Python" data-level="85">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">🐍</div><span>Python</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 24.51"/></svg><span>85%</span></div><p>Advanced</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="FastAPI" data-level="82">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">⚡</div><span>FastAPI</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 29.41"/></svg><span>82%</span></div><p>Advanced</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="PostgreSQL" data-level="87">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">🐘</div><span>PostgreSQL</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 21.24"/></svg><span>87%</span></div><p>Expert</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-category">
+          <h3 class="stack-cat-title"><span class="stack-icon">☁️</span> Cloud & DevOps</h3>
+          <div class="stack-cards">
+            <div class="skill-card" data-skill="AWS" data-level="88">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo aws-logo">AWS</div><span>AWS</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 19.61"/></svg><span>88%</span></div><p>Expert</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="Docker" data-level="90">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">🐳</div><span>Docker</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 16.34"/></svg><span>90%</span></div><p>Expert</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="Kubernetes" data-level="75">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">☸️</div><span>Kubernetes</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 40.85"/></svg><span>75%</span></div><p>Intermediate</p></div>
+              </div>
+            </div>
+            <div class="skill-card" data-skill="CI/CD" data-level="83">
+              <div class="skill-card-inner">
+                <div class="skill-card-front"><div class="skill-logo">🔄</div><span>CI/CD</span></div>
+                <div class="skill-card-back"><div class="skill-level-ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="ring-bg"/><circle cx="30" cy="30" r="26" class="ring-fill" style="stroke-dasharray: 163.4; stroke-dashoffset: 27.78"/></svg><span>83%</span></div><p>Advanced</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- 3D orbiting sphere scene -->
+    <canvas id="stackCanvas"></canvas>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section projects" id="projects">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">03 / Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A selection of things I've built</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" data-tilt>
+          <div class="project-card-glow"></div>
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MongoDB</span>
+            </div>
+            <h3 class="project-title">AI Chat Platform</h3>
+            <p class="project-desc">
+              A real-time AI-powered chat application with multi-model support, 
+              custom personas, and an advanced prompt engineering studio. 
+              Handles 10k+ concurrent connections via WebSockets.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              <a href="#" class="project-link">GitHub <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card featured" data-tilt>
+          <div class="project-card-glow"></div>
+          <div class="project-number">02</div>
+          <div class="project-badge">Featured</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">AWS</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Stripe</span>
+            </div>
+            <h3 class="project-title">SaaS Analytics Dashboard</h3>
+            <p class="project-desc">
+              Full-featured B2B SaaS platform providing real-time business intelligence, 
+              custom report builders, and automated insight generation using LLMs. 
+              Serving 500+ businesses with 99.9% uptime.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              <a href="#" class="project-link">GitHub <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-tilt>
+          <div class="project-card-glow"></div>
+          <div class="project-number">03</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">Docker</span>
+              <span class="project-tag">Redis</span>
+            </div>
+            <h3 class="project-title">Microservices E-Commerce</h3>
+            <p class="project-desc">
+              Scalable e-commerce backend using microservices architecture with 
+              event-driven communication, distributed caching, and automated scaling 
+              on Kubernetes. Processes 1M+ orders/day.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">Case Study <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              <a href="#" class="project-link">GitHub <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-tilt>
+          <div class="project-card-glow"></div>
+          <div class="project-number">04</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Three.js</span>
+              <span class="project-tag">WebGL</span>
+              <span class="project-tag">GLSL</span>
+            </div>
+            <h3 class="project-title">3D Data Visualizer</h3>
+            <p class="project-desc">
+              An interactive 3D data visualization tool that renders complex datasets 
+              in real-time using WebGL shaders and custom GLSL programs. 
+              Used by researchers at 3 universities.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              <a href="#" class="project-link">GitHub <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section education" id="education">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">04 / Education</span>
+        <h2 class="section-title">Academic Journey</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2021 – 2025</div>
+            <h3 class="timeline-title">B.Tech — Computer Science & Engineering</h3>
+            <div class="timeline-institution">🏛️ XYZ Institute of Technology, New Delhi</div>
+            <p class="timeline-desc">
+              CGPA: 8.9/10 · Specialization in AI & Distributed Systems · 
+              Published 2 research papers on edge computing and federated learning.
+            </p>
+            <div class="timeline-tags">
+              <span>Algorithms</span><span>OS</span><span>DBMS</span><span>ML</span><span>Networks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2019 – 2021</div>
+            <h3 class="timeline-title">Higher Secondary — Science (PCM + CS)</h3>
+            <div class="timeline-institution">🏫 ABC Senior Secondary School, New Delhi</div>
+            <p class="timeline-desc">
+              Percentage: 94.6% · State Topper in Computer Science · 
+              National Olympiad finalist in Mathematics and Informatics.
+            </p>
+            <div class="timeline-tags">
+              <span>Physics</span><span>Chemistry</span><span>Math</span><span>CS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section class="section certifications" id="certifications">
+    <canvas id="certCanvas"></canvas>
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">05 / Certifications</span>
+        <h2 class="section-title">Credentials</h2>
+        <p class="section-subtitle">Validated expertise from industry leaders</p>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon aws-badge">☁</div>
+          <div class="cert-body">
+            <span class="cert-issuer">Amazon Web Services</span>
+            <h3 class="cert-title">AWS Solutions Architect</h3>
+            <span class="cert-level">Professional</span>
+          </div>
+          <div class="cert-year">2024</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon gcp-badge">G</div>
+          <div class="cert-body">
+            <span class="cert-issuer">Google Cloud</span>
+            <h3 class="cert-title">Professional Cloud Developer</h3>
+            <span class="cert-level">Professional</span>
+          </div>
+          <div class="cert-year">2023</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon meta-badge">M</div>
+          <div class="cert-body">
+            <span class="cert-issuer">Meta</span>
+            <h3 class="cert-title">React Advanced Developer</h3>
+            <span class="cert-level">Advanced</span>
+          </div>
+          <div class="cert-year">2023</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon k8s-badge">⎈</div>
+          <div class="cert-body">
+            <span class="cert-issuer">CNCF / Linux Foundation</span>
+            <h3 class="cert-title">Certified Kubernetes Administrator</h3>
+            <span class="cert-level">Professional</span>
+          </div>
+          <div class="cert-year">2024</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon tf-badge">🧠</div>
+          <div class="cert-body">
+            <span class="cert-issuer">DeepLearning.AI</span>
+            <h3 class="cert-title">Deep Learning Specialization</h3>
+            <span class="cert-level">Specialization</span>
+          </div>
+          <div class="cert-year">2022</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon gh-badge">⬡</div>
+          <div class="cert-body">
+            <span class="cert-issuer">GitHub</span>
+            <h3 class="cert-title">GitHub Actions Certified</h3>
+            <span class="cert-level">Associate</span>
+          </div>
+          <div class="cert-year">2023</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon mongo-badge">🍃</div>
+          <div class="cert-body">
+            <span class="cert-issuer">MongoDB University</span>
+            <h3 class="cert-title">MongoDB Developer Certified</h3>
+            <span class="cert-level">Associate</span>
+          </div>
+          <div class="cert-year">2022</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+        <div class="cert-card" data-cert>
+          <div class="cert-shine"></div>
+          <div class="cert-icon az-badge">🔷</div>
+          <div class="cert-body">
+            <span class="cert-issuer">Microsoft</span>
+            <h3 class="cert-title">Azure Fundamentals AZ-900</h3>
+            <span class="cert-level">Fundamentals</span>
+          </div>
+          <div class="cert-year">2022</div>
+          <div class="cert-verify">Verified ✓</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">06 / Contact</span>
+        <h2 class="section-title">Let's Build Something</h2>
+        <p class="section-subtitle">Open for collaborations, freelance, and full-time opportunities</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" id="emailContact">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:ansh@example.com" class="contact-value">ansh@example.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="linkedinContact">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <a href="#" class="contact-value">linkedin.com/in/anshsharma</a>
+            </div>
+          </div>
+          <div class="contact-item" id="githubContact">
+            <div class="contact-icon">⬡</div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <a href="#" class="contact-value">github.com/anshsharma</a>
+            </div>
+          </div>
+          <div class="contact-item" id="twitterContact">
+            <div class="contact-icon">🐦</div>
+            <div>
+              <div class="contact-label">Twitter / X</div>
+              <a href="#" class="contact-value">@anshsharma_dev</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="formName" class="form-input" placeholder=" " required />
+            <label for="formName" class="form-label">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" class="form-input" placeholder=" " required />
+            <label for="formEmail" class="form-label">Your Email</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="formSubject" class="form-input" placeholder=" " />
+            <label for="formSubject" class="form-label">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="formMsg" class="form-input form-textarea" placeholder=" " required rows="4"></textarea>
+            <label for="formMsg" class="form-label">Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-full" id="submitBtn">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo"><span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span></div>
+      <p class="footer-copy">Designed & Built by <strong>Ansh Sharma</strong> · © 2025</p>
+      <div class="footer-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
